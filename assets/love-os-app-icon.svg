@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Love OS — сердечный курсор</title>
+  <desc id="desc">Малиновый квадрат, чёрное сердце и молочный квадратный курсор.</desc>
+  <rect width="256" height="256" rx="58" fill="#FF3F62"/>
+  <path d="M128 196c-11-11-63-49-79-79-18-34 2-70 38-70 20 0 34 11 41 25 7-14 21-25 41-25 36 0 56 36 38 70-16 30-68 68-79 79Z" fill="#141312"/>
+  <rect x="143" y="137" width="34" height="34" rx="7" fill="#F3EEDC"/>
+  <path d="M150 154h20" stroke="#141312" stroke-width="7" stroke-linecap="round"/>
+</svg>
